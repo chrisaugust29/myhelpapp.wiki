@@ -37,3 +37,17 @@
 |-----------------|-----------|--------------------|
 | 'id;            | integer   | not null, Primary  |
 | 'category'      | string    | not null, unique   |
+* has_many business
+
+## reviews
+| **column name** | data type | details                  |
+|-----------------|-----------|--------------------------|
+| 'id;            | integer   | not null, Primary        |
+| 'rating'        | integer   | not null                 |
+| 'body'          | text      | not null                 |
+| 'user_id'       | integer   | not null, index, Foreign |
+| 'business_id'   | integer   | not null, index, Foreign |
+| 'created_at'    | string    | not null                 |
+| 'updated_at'    | string    | not null                 |
+* belongs_to user
+* belongs_to business
