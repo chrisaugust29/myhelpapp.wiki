@@ -1,1 +1,39 @@
-this is data base
+## Welcome to Help! 
+
+## users 
+| **column name**   | data type | details                 |
+|-------------------|-----------|-------------------------|
+| 'id;              | integer   | not null, index         |
+| 'first_name'      | string    | not null                |
+| 'last_name'       | string    | not null                |
+| 'email'           | string    | not null, index, unique |
+| 'location'        | string    | not null                |
+| 'password_digest' | string    | not null                |
+| 'session_token'   | string    | not null, index, unique |
+| created_at        | datetime  | not null                |
+| updated_at        | datetime  | not null                |
+* users have many reviews 
+
+## business
+| **column name** | data type | details            |
+|-----------------|-----------|--------------------|
+| 'id;            | integer   | not null, Primary  |
+| 'name'          | string    | not null, unique   |
+| 'category'      | string    | not null           |
+| 'street'        | string    | not null           |
+| 'city'          | string    | not null           |
+| 'zip_code'      | integer   | not null           |
+| 'webpage'       | string    | not null           |
+| 'phone_number'  | integer   | not null           |
+| 'price'         | string    | not null           |
+| 'rating'        | integer   | not null           |
+| created_at      | datetime  | not null           |
+| updated_at      | datetime  | not null           |
+* business have many reviews
+* business has_many categories 
+
+## category 
+| **column name** | data type | details            |
+|-----------------|-----------|--------------------|
+| 'id;            | integer   | not null, Primary  |
+| 'category'      | string    | not null, unique   |
