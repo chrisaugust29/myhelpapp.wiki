@@ -11,6 +11,6 @@
 ## 5. Google Maps (1 Day)
 * Displays map on page 
 * Displays distance from User to place
-## 7. Search feature (2 Days)
+## 6. Search feature (2 Days)
 * Users can filter by location/category/ratings.
-## 8. Production README (1 Day)
+## 7. Production README (1 Day)
