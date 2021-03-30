@@ -1,3 +1,6 @@
+#  Minimum Viable Product
+This app is a direct clone of Yelp, that allows users to post ratings, personal reviews, pictures or create different businesses. These businesses are all searchable by their name location and category of business. 
+
 ## 1. Hosting on Heroku  (1 Day)
 ## 2. Account creating, logins + Demo log in. (2 Days)
 * New User Sign Up
