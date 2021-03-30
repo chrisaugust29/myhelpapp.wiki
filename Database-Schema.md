@@ -1,6 +1,6 @@
 ## Welcome to Help! 
 
-## Users 
+## `users` 
 | **column name**   | data type | details                 |
 |-------------------|-----------|-------------------------|
 | `id`              | integer   | not null primary key,         |
@@ -17,7 +17,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Business
+## `business`
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, primary key  |
@@ -35,14 +35,14 @@
 * `business_id` references `reviews` and `categories`
 
 
-## Category 
+## `category` 
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, primary key  |
 | `category`     | string    | not null, unique   |
 * `category_id` references business
 
-## Reviews
+## `reviews`
 | **column name** | data type | details                  |
 |-----------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key     |
