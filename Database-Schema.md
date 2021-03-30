@@ -3,7 +3,7 @@
 ## Users 
 | **column name**   | data type | details                 |
 |-------------------|-----------|-------------------------|
-| `id`              | integer   | not null,         |
+| `id`              | integer   | not null primary key,         |
 | `username`      | string    | not null, indexed unique                |
 | `first_last_name`       | string    | not null                |
 | `email`           | string    | not null, indexed, unique |
