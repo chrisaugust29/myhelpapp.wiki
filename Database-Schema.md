@@ -17,7 +17,7 @@
 ## Business
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
-| `id`            | integer   | not null, Primary  |
+| `id`            | integer   | not null, primary key  |
 | `name`          | string    | not null, unique   |
 | `category`      | string    | not null           |
 | `street`        | string    | not null           |
@@ -35,18 +35,18 @@
 ## Category 
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
-| `id`            | integer   | not null, Primary  |
+| `id`            | integer   | not null, primary key  |
 | `category`     | string    | not null, unique   |
 * has_many business
 
 ## Reviews
 | **column name** | data type | details                  |
 |-----------------|-----------|--------------------------|
-| `id`            | integer   | not null, Primary        |
+| `id`            | integer   | not null, primary key     |
 | `rating`        | integer   | not null                 |
 | `body`          | text      | not null                 |
-| `user_id`       | integer   | not null, index, Foreign |
-| `business_id`   | integer   | not null, index, Foreign |
+| `user_id`       | integer   | not null, index, foreign key |
+| `business_id`   | integer   | not null, index, foreign key |
 | `created_at`    | string    | not null                 |
 | `updated_at`    | string    | not null                 |
 * belongs_to user
