@@ -1,6 +1,6 @@
 ## Welcome to Help! 
 
-## users 
+## Users 
 | **column name**   | data type | details                 |
 |-------------------|-----------|-------------------------|
 | `id`              | integer   | not null, index         |
@@ -14,7 +14,7 @@
 | `updated_at`        | datetime  | not null                |
 * users have many reviews 
 
-## business
+## Business
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, Primary  |
@@ -32,14 +32,14 @@
 * business have many reviews
 * business has_many categories 
 
-## category 
+## Category 
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, Primary  |
 | `category`     | string    | not null, unique   |
 * has_many business
 
-## reviews
+## Reviews
 | **column name** | data type | details                  |
 |-----------------|-----------|--------------------------|
 | `id`            | integer   | not null, Primary        |
