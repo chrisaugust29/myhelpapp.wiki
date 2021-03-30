@@ -1,4 +1,4 @@
-## Welcome to Help! 
+## Postgres Database Schema
 
 ## `users` 
 | **column name**   | data type | details                 |
