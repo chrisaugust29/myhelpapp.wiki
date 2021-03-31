@@ -83,6 +83,6 @@
     login: ["Incorrect username/password"],
     reviewForm: ["Review body cannot be blank"],
   },
-  session: { currentUserId: 13
+  session: { currentUserId: 13 }
 }
 ```
