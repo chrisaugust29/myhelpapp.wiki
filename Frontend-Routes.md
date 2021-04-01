@@ -1,11 +1,11 @@
 * `/`
-   * `Main Page`
+   * `MainPage`
 * `/login`
-  * `Session Form`
+  * `SessionForm`
 * `/signup`
   * `Session Form`
 * `/business/:id`
-  * `Business Component`
+  * `BusinessComponent`
   * `ReviewsIndex`
 * `/reviews/new`
   * `ReviewForm`
