@@ -24,7 +24,7 @@
       13: {
         id: 13,
         name: "Applebees",
-        reviewIds [13],
+        reviewIds: [13],
         category: "American",
         street: "333 Bell st",
         city: "San Francisco",
@@ -38,7 +38,7 @@
       49: {
         id: 49,
         name: "Ginto",
-        reviewIds [49],
+        reviewIds: [49],
         category: "Japanese",
         street: "3443 Montgomery st",
         city: "Portland",
@@ -63,6 +63,7 @@
     review: {
       7: {
         id: 7,
+        businessId: 7,
         rating: 5,
         body: "the food was gross",
         user_id: "11",
@@ -70,6 +71,7 @@
       },
      5: {
         id: 5,
+        businessId: 5,
         rating: 2.3,
         body: "Delicious meal",
         author_id: "32",
