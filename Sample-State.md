@@ -7,7 +7,8 @@
       1: {
         id: 1,
         username: "iamtheone12",
-        first_last_name: "Gerald Bloom",
+        firstName: "Gerald",
+        lastName: "Bloom,
         email: "Gerald_Bloom@yahoo.com",
         location: "San Francisco"
 
@@ -15,7 +16,8 @@
        2: {
         id: 2,
         username: "jonlow334",
-        first_last_name: "Jonathan Herald",
+        firstName: "Jonathan",
+        lastName: "Herald',
         email: "jlow1203@yahoo.com",
         location: "Las Vegas"
       },
@@ -24,13 +26,13 @@
       13: {
         id: 13,
         name: "Applebees",
-        category_id: [2],
+        categoryId: [2],
         reviewIds: [13],
         street: "333 Bell st",
         city: "San Francisco",
-        zip_code: "94030",
+        zipcode: "94030",
         webpage: "applebees.com",
-        phone_number: (650)-333-1448,
+        phoneNumber: (650)-333-1448,
         price: "10",
         rating: 2,
      
@@ -42,9 +44,9 @@
         reviewIds: [49],
         street: "3443 Montgomery st",
         city: "Portland",
-        zip_code: "94032",
+        zipcode: "94032",
         webpage: "gintoexpresso.com",
-        phone_number: (421)-322-1798,
+        phoneNumber: (421)-322-1798,
         price: "34",
         rating: 5,  
       }
@@ -66,16 +68,16 @@
         businessId: 7,
         rating: 5,
         body: "the food was gross",
-        user_id: "11",
-        business_id: "2",     
+        userId: "11",
+        businessId: "2",     
       },
      5: {
         id: 5,
         businessId: 5,
         rating: 2.3,
         body: "Delicious meal",
-        author_id: "32",
-        business_id: "4",     
+        authorId: "32",
+        businessId: "4",     
       },
     },
 
