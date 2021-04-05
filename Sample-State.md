@@ -24,6 +24,7 @@
       13: {
         id: 13,
         name: "Applebees",
+        category_id: 2,
         reviewIds: [13],
         category: "American",
         street: "333 Bell st",
@@ -38,6 +39,7 @@
       49: {
         id: 49,
         name: "Ginto",
+        category_id: 4,
         reviewIds: [49],
         category: "Japanese",
         street: "3443 Montgomery st",
