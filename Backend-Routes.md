@@ -11,12 +11,13 @@
 * `DELETE /api/session` - user log out
 ### `businesses`
 * `GET /api/businesses` - returns business 
-* `GET/api/businesses/:id` - returns business info page 
-* `GET/api/businesses/:reviewId` - returns reviews of business 
+* `GET/api/businesses/:businessesId` - returns business info/reviews page
+* `POST/api/businesses/` - User creates business 
+* `PATCH/api/businesses/:businessesId` - User edits business 
+* `DELETE/api/businesses/:businessesId` - User deletes business 
+ 
 ### `reviews`
-* `GET /api/reviews` - returns reviews
 * `GET /api/reviews/:id` - returns specific review 
-* `GET /api/reviews/:businessId` - returns specific business 
 * `POST /api/reviews` - creates review
 * `PATCH /api/reviews/:id` - edit a review 
 * `DELETE /api/reviews/:id` - destroys the review
