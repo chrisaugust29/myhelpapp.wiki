@@ -6,6 +6,7 @@
   * `Session Form`
 * `/business/:id`
   * `BusinessComponent`
+  * `business info: categories/locations/ratings/pictures`
   * `ReviewsIndex`
 * `/reviews/new`
   * `ReviewForm`
