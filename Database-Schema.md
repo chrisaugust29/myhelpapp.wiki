@@ -5,9 +5,9 @@
 |-------------------|-----------|-------------------------|
 | `id`              | integer   | not null primary key,         |
 | `username`      | string    | not null, indexed unique                |
-| `first_last_name`       | string    | not null                |
+| `first_name`       | string    | not null                |
+| `last_name`       | string    | not null                |
 | `email`           | string    | not null, indexed, unique |
-| `location`        | string    | not null                |
 | `password_digest` | string    | not null                |
 | `session_token`  | string    | not null, indexed, unique |
 | `created_at`        | datetime  | not null                |
@@ -22,6 +22,7 @@
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, primary key  |
 | `name`          | string    | not null, unique   |
+| `creator_id`      | integer   | not null, foreign key  |
 | `category`      | string    | not null           |
 | `street`        | string    | not null           |
 | `city`         | string    | not null           |
@@ -32,15 +33,26 @@
 | `rating`        | integer   | not null           |
 | `created_at`      | datetime  | not null           |
 | `updated_at`      | datetime  | not null           |
-* `business_id` references `reviews` and `categories`
+* `creator_id` references `users`
 
 
 ## `category` 
 | **column name** | data type | details            |
 |-----------------|-----------|--------------------|
 | `id`            | integer   | not null, primary key  |
-| `category`     | string    | not null, unique   |
-* `category_id` references business
+| `category`     | string    | not null, indexed   |
+* index on `category, unique: true`
+
+## `business category` 
+| **column name** | data type | details            |
+|-----------------|-----------|--------------------|
+| `id`            | integer   | not null, primary key  |
+| `category_id`     | string    | not null, indexed, foreign key   |
+| `business_id`     | string    | not null, indexed, foreign key   |
+| `created_at`      | datetime  | not null           |
+| `updated_at`      | datetime  | not null           |
+* `category_id` references `category`
+* `business_id` references `business`
 
 ## `reviews`
 | **column name** | data type | details                  |
