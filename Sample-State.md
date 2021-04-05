@@ -24,7 +24,7 @@
       13: {
         id: 13,
         name: "Applebees",
-        category_id: 2,
+        category_id: [2],
         reviewIds: [13],
         street: "333 Bell st",
         city: "San Francisco",
@@ -38,7 +38,7 @@
       49: {
         id: 49,
         name: "Ginto",
-        category_id: 4,
+        category_id: [4],
         reviewIds: [49],
         street: "3443 Montgomery st",
         city: "Portland",
