@@ -33,9 +33,7 @@
         zipcode: "94030",
         webpage: "applebees.com",
         phoneNumber: (650)-333-1448,
-        price: "10",
-        rating: 2,
-     
+       
       },
       49: {
         id: 49,
@@ -46,9 +44,9 @@
         city: "Portland",
         zipcode: "94032",
         webpage: "gintoexpresso.com",
-        phoneNumber: (421)-322-1798,
-        price: "34",
-        rating: 5,  
+        phoneNumber: (421)-322-1798
+        
+          
       }
     },
     category: {
@@ -69,7 +67,8 @@
         rating: 5,
         body: "the food was gross",
         userId: "11",
-        businessId: "2",     
+        businessId: "2",
+        rating: 3,     
       },
      5: {
         id: 5,
@@ -77,7 +76,8 @@
         rating: 2.3,
         body: "Delicious meal",
         authorId: "32",
-        businessId: "4",     
+        businessId: "4",
+        rating: 5     
       },
     },
 
