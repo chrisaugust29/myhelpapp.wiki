@@ -29,8 +29,6 @@
 | `zip_code`      | integer   | not null           |
 | `webpage`       | string    | not null           |
 | `phone_number`  | integer   | not null           |
-| `price`         | string    | not null           |
-| `rating`        | integer   | not null           |
 | `created_at`      | datetime  | not null           |
 | `updated_at`      | datetime  | not null           |
 * `creator_id` references `users`
@@ -62,6 +60,7 @@
 | `body`          | text      | not null                 |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `business_id`   | integer   | not null, indexed, foreign key |
+| `rating`        | integer   | not null           |
 | `created_at`    | string    | not null                 |
 | `updated_at`    | string    | not null                 |
 * `reviews_id` references `users`
