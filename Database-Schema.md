@@ -58,10 +58,9 @@
 | `id`            | integer   | not null, primary key     |
 | `rating`        | integer   | not null                 |
 | `body`          | text      | not null                 |
-| `user_id`       | integer   | not null, indexed, foreign key |
+| `author_id`       | integer   | not null, indexed, foreign key |
 | `business_id`   | integer   | not null, indexed, foreign key |
 | `created_at`    | string    | not null                 |
 | `updated_at`    | string    | not null                 |
-* `reviews_id` references `users`
-* `user_id` references `users`
+* `author_id` references `users`
 * `business_id` references `businesses`
