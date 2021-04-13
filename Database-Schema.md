@@ -60,7 +60,6 @@
 | `body`          | text      | not null                 |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `business_id`   | integer   | not null, indexed, foreign key |
-| `rating`        | integer   | not null           |
 | `created_at`    | string    | not null                 |
 | `updated_at`    | string    | not null                 |
 * `reviews_id` references `users`
